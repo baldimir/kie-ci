@@ -87,7 +87,7 @@ job(jobName) {
             useGitHubHooks()
             triggerPhrase(".*[j|J]enkins,?.*(retest|test).*")
             cron("")
-            orgWhitelist(["kiegroup"])
+            orgWhitelist(["kubesmarts"])
             allowMembersOfWhitelistedOrgsAsAdmin()
             whiteListTargetBranches([repoBranch])
             extensions {

@@ -77,7 +77,7 @@ def folderPath="KIE/kie-tools/upgradeVersions"
 pipelineJob("${folderPath}/deploy-SNAPSHOT-version") {
 
     description('''
-    Pipeline job for upgrading all kiegroup reps to the next SNAPSHOT version<br>
+    Pipeline job for upgrading all kubesmarts reps to the next SNAPSHOT version<br>
     and deploy it to SNAPSHOT Nexus.<br>
     It is needed that the new SNAPSHOTS exist before bumping-up and pushing to any branch, so developer haven't to wait a full day for the new SNAPSHOTS.<br>
     They will be overwritten whith any deploy job.<br>

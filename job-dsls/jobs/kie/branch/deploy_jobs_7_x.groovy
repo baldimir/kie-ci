@@ -1,5 +1,5 @@
 /**
- * Creates all the standard "deploy" jobs for appformer (formerly known as uberfire) and kiegroup GitHub org. units.
+ * Creates all the standard "deploy" jobs for appformer (formerly known as uberfire) and kubesmarts GitHub org. units.
  */
 import org.kie.jenkins.jobdsl.Constants
 
@@ -171,27 +171,27 @@ for (repoConfig in REPO_CONFIGS) {
                 contentType('default')
                 triggers {
                     failure{
-                        subject('[$REPO_BRANCH] kiegroup/$JOB_BASE_NAME deploy $BUILD_STATUS')
+                        subject('[$REPO_BRANCH] kubesmarts/$JOB_BASE_NAME deploy $BUILD_STATUS')
 
-                        content('\n\nThe status of deploy kiegroup/$JOB_BASE_NAME was: $BUILD_STATUS\n\nPlease go to $BUILD_URL/consoleText\n(IMPORTANT: you need have access to Red Hat VPN to access this link)')
+                        content('\n\nThe status of deploy kubesmarts/$JOB_BASE_NAME was: $BUILD_STATUS\n\nPlease go to $BUILD_URL/consoleText\n(IMPORTANT: you need have access to Red Hat VPN to access this link)')
 
                         sendTo {
                             recipientList("${zulipStream}")
                         }
                     }
                     unstable {
-                        subject('[$REPO_BRANCH] kiegroup/$JOB_BASE_NAME deploy $BUILD_STATUS')
+                        subject('[$REPO_BRANCH] kubesmarts/$JOB_BASE_NAME deploy $BUILD_STATUS')
 
-                        content('\n\nThe status of deploy kiegroup/$JOB_BASE_NAME was: $BUILD_STATUS\n\nPlease go to $BUILD_URL/consoleText\n(IMPORTANT: you need have access to Red Hat VPN to access this link)\n\n${FAILED_TESTS}')
+                        content('\n\nThe status of deploy kubesmarts/$JOB_BASE_NAME was: $BUILD_STATUS\n\nPlease go to $BUILD_URL/consoleText\n(IMPORTANT: you need have access to Red Hat VPN to access this link)\n\n${FAILED_TESTS}')
 
                         sendTo {
                             recipientList("${zulipStream}")
                         }
                     }
                     success{
-                        subject('[$REPO_BRANCH] kiegroup/$JOB_BASE_NAME deploy $BUILD_STATUS')
+                        subject('[$REPO_BRANCH] kubesmarts/$JOB_BASE_NAME deploy $BUILD_STATUS')
 
-                        content('\n\nThe status of deploy kiegroup/$JOB_BASE_NAME was: $BUILD_STATUS')
+                        content('\n\nThe status of deploy kubesmarts/$JOB_BASE_NAME was: $BUILD_STATUS')
 
                         sendTo{
                             recipientList("${zulipStream}")

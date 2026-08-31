@@ -15,7 +15,7 @@ pipeline {
         }
         stage('Checkout droolsjbpm-build-bootstrap') {
             steps {
-                checkout([$class: 'GitSCM', branches: [[name: '$BASE_BRANCH']], browser: [$class: 'GithubWeb', repoUrl: 'git@github.com:kiegroup/jenkins-pipeline-shared-libraries.git'], doGenerateSubmoduleConfigurations: false, extensions: [[$class: 'RelativeTargetDirectory', relativeTargetDir: 'jenkins-pipeline-shared-libraries']], submoduleCfg: [], userRemoteConfigs: [[credentialsId: 'kie-ci-user-key', url: 'git@github.com:kiegroup/jenkins-pipeline-shared-libraries.git']]])
+                checkout([$class: 'GitSCM', branches: [[name: '$BASE_BRANCH']], browser: [$class: 'GithubWeb', repoUrl: 'git@github.com:kubesmarts/jenkins-pipeline-shared-libraries.git'], doGenerateSubmoduleConfigurations: false, extensions: [[$class: 'RelativeTargetDirectory', relativeTargetDir: 'jenkins-pipeline-shared-libraries']], submoduleCfg: [], userRemoteConfigs: [[credentialsId: 'kie-ci-user-key', url: 'git@github.com:kubesmarts/jenkins-pipeline-shared-libraries.git']]])
                 dir("${WORKSPACE}" + '/jenkins-pipeline-shared-libraries') {
                     sh 'pwd \\n' +
                        'git branch \\n' +
@@ -70,7 +70,7 @@ pipelineJob(jobName) {
                     |- checks out a new branch (parameter BRANCH_NAME) based on the BASE_BRANCH<br>
                     |- Maven clean installs the new branch
                     |- if the build was successful and didn't break the new branch (parameter BRANCH_NAME) is pushed to origin<br>
-                    |&nbsp;&nbsp;where origin = <i><b>git@github.com:kiegroup/jenkins-pipeline-shared-libraries.git
+                    |&nbsp;&nbsp;where origin = <i><b>git@github.com:kubesmarts/jenkins-pipeline-shared-libraries.git
                     |
                     |""".stripMargin())
 

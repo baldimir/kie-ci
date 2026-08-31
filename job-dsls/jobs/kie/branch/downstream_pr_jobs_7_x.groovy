@@ -1,5 +1,5 @@
 /**
- * Creates full downstream pullrequest (PR) jobs for kiegroup GitHub org. units.
+ * Creates full downstream pullrequest (PR) jobs for kubesmarts GitHub org. units.
  * These jobs execute the full downstream build for a specific PR to make sure the changes do not break the downstream repos.
  */
 import org.kie.jenkins.jobdsl.Constants
@@ -18,7 +18,7 @@ def final DEFAULTS = [
         findbugsFile           : Constants.FINDBUGS_FILE,
         buildJDKTool           : '',
         buildMavenTool         : '',
-        buildChainGroup        : 'kiegroup',
+        buildChainGroup        : 'kubesmarts',
         buildChainBranch       : 'main'
 ]
 // override default config for specific repos (if needed)

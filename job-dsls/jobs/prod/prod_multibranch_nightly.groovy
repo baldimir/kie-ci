@@ -9,13 +9,13 @@ def final DEFAULTS = [
         prodJobName : 'rhba.nightly',
         scrPath : '.ci/jenkins/Jenkinsfile.nightly',
         repo : 'droolsjbpm-build-bootstrap',
-        repUrl : 'https://github.com/kiegroup/droolsjbpm-build-bootstrap',
-        organization : 'kiegroup',
+        repUrl : 'https://github.com/kubesmarts/droolsjbpm-build-bootstrap',
+        organization : 'kubesmarts',
         credId : 'kie-ci',
         jobId : '00121',
         libName : 'jenkins-pipeline-shared-libraries',
         libBranch : 'main',
-        remoteName : 'https://github.com/kiegroup/jenkins-pipeline-shared-libraries.git'
+        remoteName : 'https://github.com/kubesmarts/jenkins-pipeline-shared-libraries.git'
         ]
 
 def final REPO_CONFIGS = [
@@ -23,7 +23,7 @@ def final REPO_CONFIGS = [
         "kogito.nightly"  : [
             prodJobName : 'kogito.nightly',
             repo : 'kogito-pipelines',
-            repUrl : 'https://github.com/kiegroup/kogito-pipelines',
+            repUrl : 'https://github.com/kubesmarts/kogito-pipelines',
             scrPath : '.ci/jenkins/Jenkinsfile.prod.nightly',
             jobId : '00242'
         ],
@@ -31,7 +31,7 @@ def final REPO_CONFIGS = [
            prodJobName : 'drools-ansible-integration.nightly',
            scrPath : '.ci/jenkins/Jenkinsfile.prod.nightly',
            repo : 'drools-ansible-rulebook-integration',
-           repUrl : 'https://github.com/kiegroup/drools-ansible-rulebook-integration',
+           repUrl : 'https://github.com/kubesmarts/drools-ansible-rulebook-integration',
            jobId : '00968'
         ],
 ]

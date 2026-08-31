@@ -34,7 +34,7 @@ for (repoConfig in REPO_CONFIGS) {
     additionalArtifacts = additionalArtifacts.replaceAll("[\\[\\]]", "")
     String additionalTimeout = get("timeoutMins")
 
-    String gitHubJenkinsfileRepUrl = "https://github.com/kiegroup/droolsjbpm-build-bootstrap/"
+    String gitHubJenkinsfileRepUrl = "https://github.com/kubesmarts/droolsjbpm-build-bootstrap/"
 
     // Creation of folders where jobs are stored
     folder("KIE")

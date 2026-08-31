@@ -46,7 +46,7 @@ runs:
   - name: Checkout Seed repo
     uses: actions/checkout@v6
     with:
-      repository: kiegroup/kogito-pipelines
+      repository: kubesmarts/kogito-pipelines
       ref: main
       path: seed_repo
 

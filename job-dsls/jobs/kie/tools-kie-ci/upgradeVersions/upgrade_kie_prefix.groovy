@@ -104,7 +104,7 @@ pipelineJob("${folderPath}/upgrade-kie-prefix") {
     parameters {
         stringParam("BASE_BRANCH", "${BASE_BRANCH}", "Branch to clone and update")
         stringParam("KIE_PREFIX", "${KIE_PREFIX}", "the new KIE prefix. i.e. 7.65.0")
-        stringParam("ORGANIZATION", "${ORGANIZATION}", "organization of github: mostly kiegroup")
+        stringParam("ORGANIZATION", "${ORGANIZATION}", "organization of github: mostly kubesmarts")
         wHideParameterDefinition {
             name('AGENT_LABEL')
             defaultValue("${AGENT_LABEL}")

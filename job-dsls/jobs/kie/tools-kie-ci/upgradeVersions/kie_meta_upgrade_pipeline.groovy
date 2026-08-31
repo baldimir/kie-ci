@@ -1,6 +1,6 @@
 /**
- * pipeline that starts all needed jobs for upgrading kiegroup repositories
- * community kiegroup/repositories
+ * pipeline that starts all needed jobs for upgrading kubesmarts repositories
+ * community kubesmarts/repositories
  * kie-benchmarks
  * kie-cloud-tests
  * KIE_PREFIX change in kie-ci Constants
@@ -17,7 +17,7 @@ def CURRENT_KIE_VERSION = ""
 def NEW_KIE_VERSION=""
 def KIE_PREFIX=""
 def NEW_BRANCH=""
-def ORGANIZATION="kiegroup"
+def ORGANIZATION="kubesmarts"
 
 def metaJob='''
 pipeline {
@@ -41,7 +41,7 @@ pipeline {
             steps {
                 parallel (
                     "kieAll" : {
-                        build job: "upgrade-kiegroup-all", propagate: false, parameters: \n
+                        build job: "upgrade-kubesmarts-all", propagate: false, parameters: \n
                         [[$class: 'StringParameterValue', name: 'BASE_BRANCH', value: BASE_BRANCH], \n
                         [$class: 'StringParameterValue', name: 'CURRENT_KIE_VERSION', value: CURRENT_KIE_VERSION], \n
                         [$class: 'StringParameterValue', name: 'NEW_KIE_VERSION', value: NEW_KIE_VERSION], \n
@@ -99,13 +99,13 @@ def folderPath="KIE/kie-tools/upgradeVersions"
 
 pipelineJob("${folderPath}/kie-meta-upgrade-pipeline") {
 
-    description("This pipeline trigger jobs to upgrade kiegroup versions to a new version")
+    description("This pipeline trigger jobs to upgrade kubesmarts versions to a new version")
 
     parameters {
         stringParam("BASE_BRANCH", "${BASE_BRANCH}", "Branch to clone and update")
         stringParam("CURRENT_KIE_VERSION", "${CURRENT_KIE_VERSION}", "the current version of KIE repositories on BASE_BRANCH")
         stringParam("NEW_KIE_VERSION", "${NEW_KIE_VERSION}", "KIE versions on BASE_BRANCH should be bumped up to this version")
-        stringParam("ORGANIZATION", "${ORGANIZATION}", "organization of github: mostly kiegroup")
+        stringParam("ORGANIZATION", "${ORGANIZATION}", "organization of github: mostly kubesmarts")
         stringParam("KIE_PREFIX","${KIE_PREFIX}","prefix for kie versions. i.e. 7.65.0. This parameter only has to be edited when \n" +
                 "a new branch won't be created. i.e. createNewBranch = NO ")
         choiceParam("createNewBranch",["NO", "YES"],"should a new branch be created?")

@@ -24,7 +24,7 @@ class Constants {
     static final String JDK_TOOL = "kie-jdk${JDK_VERSION}"
     static final String MAIN_BRANCH = 'main'
     static final String BRANCH = 'main'
-    static final String GITHUB_ORG_UNIT = 'kiegroup'
+    static final String GITHUB_ORG_UNIT = 'kubesmarts'
     static final String PULL_REQUEST_FOLDER = 'pullrequest'
     static final String PULL_REQUEST_FOLDER_DISPLAY_NAME = 'pullrequest'
     static final String FDB_FOLDER = 'fdb'
@@ -58,7 +58,7 @@ class Constants {
     static final String CEKIT_CACHE_LOCAL = ''
     static final String VERBOSE	= 'false'
     static final String LOCAL_MVN_REP = '/home/jenkins/.m2/repository'
-    static final String REPO_FILE_URL = "https://raw.githubusercontent.com/kiegroup/droolsjbpm-build-bootstrap/${BRANCH}/script/repository-list.txt"
+    static final String REPO_FILE_URL = "https://raw.githubusercontent.com/kubesmarts/droolsjbpm-build-bootstrap/${BRANCH}/script/repository-list.txt"
     static final String SRCCLR_JOBS_FOLDER = 'srcclr'
     static final String PACKER_URL = 'https://releases.hashicorp.com/packer/1.7.2/packer_1.7.2_linux_amd64.zip'
     static final String FINDBUGS_FILE = '**/spotbugsXml.xml'

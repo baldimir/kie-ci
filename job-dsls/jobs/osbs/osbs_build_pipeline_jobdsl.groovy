@@ -37,7 +37,7 @@ prodComponent.each { component ->
                 scm {
                     git {
                         remote {
-                            url("https://github.com/kiegroup/kie-ci.git")
+                            url("https://github.com/kubesmarts/kie-ci.git")
                         }
                         branch("main")
 

@@ -8,7 +8,7 @@ def folderPath = "Tools"
 folder(folderPath)
 
 pipelineJob("${folderPath}/rhba.generate-status-page-data") {
-    description('This job generates data for https://kiegroup.github.io/droolsjbpm-build-bootstrap')
+    description('This job generates data for https://kubesmarts.github.io/droolsjbpm-build-bootstrap')
 
     logRotator {
         numToKeep(20)

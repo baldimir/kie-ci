@@ -3,7 +3,7 @@
 def CURRENT_KIE_VERSION = ''
 def NEW_KIE_VERSION= ''
 def PROD_VERSION=''
-def GH_ORG_UNIT = 'kiegroup'
+def GH_ORG_UNIT = 'kubesmarts'
 def JENKINSFILE_REPO = 'start.jbpm.org'
 def JENKINSFILE_PWD= 'kie-ci'
 def JENKINSFILE_URL = "https://github.com/${GH_ORG_UNIT}/${JENKINSFILE_REPO}"

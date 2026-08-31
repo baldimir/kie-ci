@@ -99,7 +99,7 @@ job(jobName) {
         githubPullRequest {
             useGitHubHooks()
             cron("")
-            orgWhitelist(["appformer", "kiegroup"])
+            orgWhitelist(["appformer", "kubesmarts"])
             allowMembersOfWhitelistedOrgsAsAdmin()
             triggerPhrase(".*[j|J]enkins,?.*execute springboot build.*")
             onlyTriggerPhrase()

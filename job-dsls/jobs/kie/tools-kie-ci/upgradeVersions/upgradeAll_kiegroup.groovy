@@ -1,4 +1,4 @@
-// pipeline DSL job to bump up branches ($baseBranch) of all community kiegroup repositories to certain version (NEW_KIE_VERSION)
+// pipeline DSL job to bump up branches ($baseBranch) of all community kubesmarts repositories to certain version (NEW_KIE_VERSION)
 
 import org.kie.jenkins.jobdsl.Constants
 def AGENT_LABEL="rhos-01 && kie-rhel7 && kie-mem16g"
@@ -122,15 +122,15 @@ folder("KIE/kie-tools")
 folder("KIE/kie-tools/upgradeVersions")
 def folderPath="KIE/kie-tools/upgradeVersions"
 
-pipelineJob("${folderPath}/upgrade-kiegroup-all") {
+pipelineJob("${folderPath}/upgrade-kubesmarts-all") {
 
-    description('Pipeline job for upgrading versions of all kiegroup repositories on BASE_BRANCH')
+    description('Pipeline job for upgrading versions of all kubesmarts repositories on BASE_BRANCH')
 
     parameters {
         stringParam("BASE_BRANCH", "${BASE_BRANCH}", "Branch to clone and update")
         stringParam("CURRENT_KIE_VERSION", "${CURRENT_KIE_VERSION}", "the current version of KIE repositories on BASE_BRANCH")
         stringParam("NEW_KIE_VERSION", "${NEW_KIE_VERSION}", "KIE versions on BASE_BRANCH should be bumped up to this version")
-        stringParam("ORGANIZATION", "${ORGANIZATION}", "organization of github: mostly kiegroup")
+        stringParam("ORGANIZATION", "${ORGANIZATION}", "organization of github: mostly kubesmarts")
         choiceParam("createNewBranch",["NO", "YES"],"should a new branch be created?")
         stringParam("NEW_BRANCH","${NEW_BRANCH}","makes only sense if you want to create a new branch based on BASE_BRANCH and \n" +
                 "upgrade it's version. This parameter can be empty if the previous choice parameter is NO")

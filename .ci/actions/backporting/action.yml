@@ -98,7 +98,7 @@ runs:
         echo "BACKPORT_REVIEWERS=${reviewers}" >> $GITHUB_ENV
     - name: Perform pull request backporting
       id: pr-backporting
-      uses: kiegroup/git-backporting@v4.9.0
+      uses: kubesmarts/git-backporting@v4.9.0
       with:
         pull-request: ${{ inputs.original-pr-url }}
         target-branch: "${{ inputs.target-branch }}"

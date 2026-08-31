@@ -1,5 +1,5 @@
 /**
- * pipeline that sends a UMB message to trigger a job after a version update of kiegroup
+ * pipeline that sends a UMB message to trigger a job after a version update of kubesmarts
  */
 
 def VERSION_ORG_KIE = "7.46.0-SNAPSHOT"
@@ -38,13 +38,13 @@ folder("KIE")
 folder("KIE/kie-tools")
 def folderPath="KIE/kie-tools"
 
-pipelineJob("${folderPath}/send_UMB_trigger_after_kiegroup_version_update") {
+pipelineJob("${folderPath}/send_UMB_trigger_after_kubesmarts_version_update") {
 
     description("This is a pipeline job for sending an UMB trigger. <br>\
-                This job should run after kiegroup repositories (main branches) were bumped up no the next development (-SNAPSHOT) version.")
+                This job should run after kubesmarts repositories (main branches) were bumped up no the next development (-SNAPSHOT) version.")
 
     parameters {
-        stringParam("VERSION_ORG_KIE", "${VERSION_ORG_KIE}", "Please edit the current SNAPSHOT version of kiegroup reps. i.e. 7.46.0-SNAPSHOT")
+        stringParam("VERSION_ORG_KIE", "${VERSION_ORG_KIE}", "Please edit the current SNAPSHOT version of kubesmarts reps. i.e. 7.46.0-SNAPSHOT")
     }
 
     logRotator {

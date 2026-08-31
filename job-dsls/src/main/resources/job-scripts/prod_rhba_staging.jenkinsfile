@@ -11,7 +11,7 @@ RCM_HOST = RCM_HOST.trim()
 node('kie-rhel8-pipeline && !built-in') {
     def projects = [
         [
-            name: "kiegroup/rhba",
+            name: "kubesmarts/rhba",
             artifacts: [
                 [product: "rhpam", group: "org.kie.rhba", name: "rhpam", package: "zip", classifier: "add-ons"],
                 [product: "rhpam", group: "org.kie.rhba", name: "rhpam", package: "zip", classifier: "business-central-eap7-deployable"],

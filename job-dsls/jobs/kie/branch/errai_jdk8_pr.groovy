@@ -79,7 +79,7 @@ job(jobName) {
             onlyTriggerPhrase(false)
             triggerPhrase(".*[j|J]enkins,?.*run jdk8.*")
             cron("")
-            orgWhitelist(["errai", "kiegroup"])
+            orgWhitelist(["errai", "kubesmarts"])
             allowMembersOfWhitelistedOrgsAsAdmin(true)
             whiteListTargetBranches([repoBranch])
             extensions {

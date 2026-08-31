@@ -1,5 +1,5 @@
 /**
- * Creates pullrequest (PR) jobs for kiegroup GitHub org. units.
+ * Creates pullrequest (PR) jobs for kubesmarts GitHub org. units.
  */
 import org.kie.jenkins.jobdsl.Constants
 
@@ -59,7 +59,7 @@ def final REPO_CONFIGS = [
                 timeoutMins: 300,
                 label: "kie-rhel8 && kie-mem24g && !built-in",
                 artifactsToArchive: [
-                        "**/gclog" // this is a temporary file used to do some analysis: Once https://github.com/kiegroup/kie-ci/pull/652 is reverted this will disappear
+                        "**/gclog" // this is a temporary file used to do some analysis: Once https://github.com/kubesmarts/kie-ci/pull/652 is reverted this will disappear
                 ],
                 executionNumber : 25,
                 excludedRegions: ['LICENSE.*', '\\.gitignore', '.*\\.md', '.*\\.adoc', '.*\\.txt']

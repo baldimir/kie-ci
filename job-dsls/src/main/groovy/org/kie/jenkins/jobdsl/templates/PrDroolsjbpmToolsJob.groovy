@@ -138,7 +138,7 @@ class PrDroolsjbpmToolsJob extends BasicJob {
                 githubPullRequest {
 
                     // List of organizations. Their members will be whitelisted.
-                    orgWhitelist(["kiegroup"])
+                    orgWhitelist(["kubesmarts"])
 
                     // Use this option to allow members of whitelisted organisations to behave like admins, i.e. whitelist users and trigger pull request testing.
                     allowMembersOfWhitelistedOrgsAsAdmin(true)

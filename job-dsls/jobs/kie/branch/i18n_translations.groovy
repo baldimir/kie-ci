@@ -89,8 +89,8 @@ pipeline {
     }
     post {
         success {
-            emailext body: 'Here are the most recent translation files (*Constants.properties) from kiegroup repositories',
-            subject: 'kiegroup i18n translations',
+            emailext body: 'Here are the most recent translation files (*Constants.properties) from kubesmarts repositories',
+            subject: 'kubesmarts i18n translations',
             to: 'mbiarnes@redhat.com',
             attachmentsPattern: '*.zip'
             cleanWs()    

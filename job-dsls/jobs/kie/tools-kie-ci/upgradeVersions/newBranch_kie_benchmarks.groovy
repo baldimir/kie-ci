@@ -1,7 +1,7 @@
 // pipeline DSL job to bump up the version of start.jbpm.org to the latest Final version (KIE_RELEASE_VERSION) after each release
 
 def NEW_BRANCH = ''
-def GH_ORG_UNIT = 'kiegroup'
+def GH_ORG_UNIT = 'kubesmarts'
 def JENKINSFILE_REPO = 'kie-benchmarks'
 def JENKINSFILE_PWD= 'kie-ci'
 def JENKINSFILE_URL = "https://github.com/${GH_ORG_UNIT}/${JENKINSFILE_REPO}"

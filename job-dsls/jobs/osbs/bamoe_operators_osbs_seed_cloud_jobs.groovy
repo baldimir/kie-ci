@@ -148,7 +148,7 @@ prodComponent.each { Component ->
                         }
                     }
                       
-                    // Function to retrieve from the PROD_COMPONENT name the related repo name into the kiegroup org
+                    // Function to retrieve from the PROD_COMPONENT name the related repo name into the kubesmarts org
                     @NonCPS
                     private String getOperatorRepoName(prodComponent){
                         switch(prodComponent){

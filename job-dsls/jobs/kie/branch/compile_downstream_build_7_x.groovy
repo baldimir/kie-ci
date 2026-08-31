@@ -1,5 +1,5 @@
 /**
- * Creates compile downstream pullrequest (PR) jobs for kiegroup GitHub org. units.
+ * Creates compile downstream pullrequest (PR) jobs for kubesmarts GitHub org. units.
  * These jobs execute the downstream build skipping tests and skipping the gwt compilation
  * for a specific PR to make sure the changes do not break the downstream repos.
  */
@@ -19,7 +19,7 @@ def final DEFAULTS = [
         buildMavenTool         : '',
         numBuildsKeep          : 10,
         numDaysKeep            : 20,
-        buildChainGroup        : 'kiegroup'
+        buildChainGroup        : 'kubesmarts'
 ]
 // override default config for specific repos (if needed)
 def final REPO_CONFIGS = [

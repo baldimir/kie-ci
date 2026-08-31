@@ -1,5 +1,5 @@
 /**
- * Creates pullrequest (PR) jobs for kiegroup GitHub org. units.
+ * Creates pullrequest (PR) jobs for kubesmarts GitHub org. units.
  */
 import org.kie.jenkins.jobdsl.Constants
 
@@ -19,7 +19,7 @@ def final DEFAULTS = [
         buildJDKTool           : '',
         buildMavenTool         : '',
         excludedRegions        : [],
-        buildChainGroup        : 'kiegroup',
+        buildChainGroup        : 'kubesmarts',
         buildChainBranch       : 'main'
 ]
 
